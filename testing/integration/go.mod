@@ -1,4 +1,4 @@
-module github.com/zoobzio/vex/testing/integration
+module github.com/zoobz-io/vex/testing/integration
 
 go 1.24.0
 
@@ -6,7 +6,7 @@ toolchain go1.25.5
 
 require (
 	github.com/testcontainers/testcontainers-go v0.40.0
-	github.com/zoobzio/vex v0.0.0
+	github.com/zoobz-io/vex v0.0.0
 )
 
 require (
@@ -53,9 +53,9 @@ require (
 	github.com/tklauser/go-sysconf v0.3.12 // indirect
 	github.com/tklauser/numcpus v0.6.1 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
-	github.com/zoobzio/capitan v1.0.0 // indirect
-	github.com/zoobzio/clockz v1.0.0 // indirect
-	github.com/zoobzio/pipz v1.0.4 // indirect
+	github.com/zoobz-io/capitan v1.0.2 // indirect
+	github.com/zoobz-io/clockz v1.0.2 // indirect
+	github.com/zoobz-io/pipz v1.0.5 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.49.0 // indirect
 	go.opentelemetry.io/otel v1.39.0 // indirect
@@ -70,4 +70,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace github.com/zoobzio/vex => ../..
+replace github.com/zoobz-io/vex => ../..

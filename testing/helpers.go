@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/zoobzio/vex"
+	"github.com/zoobz-io/vex"
 )
 
 // MockProvider implements vex.Provider for testing.

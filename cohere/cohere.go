@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/zoobzio/vex"
+	"github.com/zoobz-io/vex"
 )
 
 // Default dimensions for Cohere models.

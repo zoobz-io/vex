@@ -13,10 +13,10 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	"github.com/zoobzio/vex"
-	"github.com/zoobzio/vex/cohere"
-	"github.com/zoobzio/vex/openai"
-	"github.com/zoobzio/vex/testing/integration/mocks"
+	"github.com/zoobz-io/vex"
+	"github.com/zoobz-io/vex/cohere"
+	"github.com/zoobz-io/vex/openai"
+	"github.com/zoobz-io/vex/testing/integration/mocks"
 )
 
 // TestOpenAI_WithMockServer tests OpenAI provider against a local mock.

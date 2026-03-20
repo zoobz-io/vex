@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/zoobzio/vex"
+	"github.com/zoobz-io/vex"
 )
 
 func TestProvider_Name(t *testing.T) {

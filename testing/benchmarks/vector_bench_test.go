@@ -3,7 +3,7 @@ package benchmarks
 import (
 	"testing"
 
-	"github.com/zoobzio/vex"
+	"github.com/zoobz-io/vex"
 )
 
 func BenchmarkVector_Normalize(b *testing.B) {

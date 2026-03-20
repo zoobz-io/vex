@@ -11,7 +11,10 @@
 coverage.out
 coverage.html
 coverage.txt
-helpers.out
+
+# Profiling
+*.prof
+*.pprof
 
 # IDE
 .idea/
@@ -26,3 +29,6 @@ Thumbs.db
 # Build
 dist/
 vendor/
+
+# Claude
+.claude/

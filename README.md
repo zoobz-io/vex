@@ -1,13 +1,13 @@
 # vex
 
-[![CI](https://github.com/zoobzio/vex/actions/workflows/ci.yml/badge.svg)](https://github.com/zoobzio/vex/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/zoobzio/vex/branch/main/graph/badge.svg)](https://codecov.io/gh/zoobzio/vex)
-[![Go Report Card](https://goreportcard.com/badge/github.com/zoobzio/vex)](https://goreportcard.com/report/github.com/zoobzio/vex)
-[![CodeQL](https://github.com/zoobzio/vex/actions/workflows/codeql.yml/badge.svg)](https://github.com/zoobzio/vex/actions/workflows/codeql.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/zoobzio/vex.svg)](https://pkg.go.dev/github.com/zoobzio/vex)
+[![CI](https://github.com/zoobz-io/vex/actions/workflows/ci.yml/badge.svg)](https://github.com/zoobz-io/vex/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/zoobz-io/vex/branch/main/graph/badge.svg)](https://codecov.io/gh/zoobz-io/vex)
+[![Go Report Card](https://goreportcard.com/badge/github.com/zoobz-io/vex)](https://goreportcard.com/report/github.com/zoobz-io/vex)
+[![CodeQL](https://github.com/zoobz-io/vex/actions/workflows/codeql.yml/badge.svg)](https://github.com/zoobz-io/vex/actions/workflows/codeql.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/zoobz-io/vex.svg)](https://pkg.go.dev/github.com/zoobz-io/vex)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/zoobzio/vex)](https://go.dev/)
-[![Release](https://img.shields.io/github/v/release/zoobzio/vex)](https://github.com/zoobzio/vex/releases)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/zoobz-io/vex)](https://go.dev/)
+[![Release](https://img.shields.io/github/v/release/zoobz-io/vex)](https://github.com/zoobz-io/vex/releases)
 
 Type-safe embedding vector generation for Go. Provider-agnostic, composable reliability, observable.
 
@@ -24,7 +24,7 @@ vec, _ := svc.Embed(ctx, "hello world")
 ## Install
 
 ```bash
-go get github.com/zoobzio/vex
+go get github.com/zoobz-io/vex
 ```
 
 Requires Go 1.24 or higher.
@@ -39,8 +39,8 @@ import (
     "fmt"
     "os"
 
-    "github.com/zoobzio/vex"
-    "github.com/zoobzio/vex/openai"
+    "github.com/zoobz-io/vex"
+    "github.com/zoobz-io/vex/openai"
 )
 
 func main() {
@@ -90,7 +90,7 @@ func main() {
 
 ## Reliability
 
-Built on [pipz](https://github.com/zoobzio/pipz) for composable reliability:
+Built on [pipz](https://github.com/zoobz-io/pipz) for composable reliability:
 
 ```go
 svc := vex.NewService(provider,
@@ -156,12 +156,12 @@ sim := vec1.Similarity(vec2, vex.Cosine)
 - **Provider-agnostic**: Swap providers without changing application code
 - **Type-safe**: Go generics and strong typing throughout
 - **Composable reliability**: Mix and match retry, timeout, circuit breaker, rate limiting
-- **Observable**: Hook signals via [capitan](https://github.com/zoobzio/capitan) for monitoring
+- **Observable**: Hook signals via [capitan](https://github.com/zoobz-io/capitan) for monitoring
 - **Chunking built-in**: Handle long texts with configurable splitting and pooling
 
 ## Documentation
 
-- [API Reference](https://pkg.go.dev/github.com/zoobzio/vex)
+- [API Reference](https://pkg.go.dev/github.com/zoobz-io/vex)
 - [Examples](./docs/examples/)
 
 ## Contributing
